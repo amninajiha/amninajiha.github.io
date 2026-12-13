@@ -37,7 +37,7 @@ SCST1133.
 
 ## Website
 
-https://amninajiha.github.io/
+https://amninajiha.github.io
 
 ## Contact
 
