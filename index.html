@@ -1,64 +1,81 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Amni Najiha's SCST1133 Data Engineering E-Portfolio">
-    <title>Amni Najiha | E-Portfolio</title>
+
+    <title>Amni Najiha | Data Engineering Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- NAVIGATION -->
-    <header>
-        <nav class="navbar">
-            <a href="#home" class="logo">AN<span>.</span></a>
+
+    <header class="header">
+
+        <nav class="nav">
+
+            <a class="brand" href="#home">AN<span>.</span></a>
 
             <div class="nav-links">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
                 <a href="#journey">Journey</a>
                 <a href="#events">Events</a>
-                <a href="#reflection">Reflection</a>
+                <a href="#reflection">Reflections</a>
                 <a href="#summary">Summary</a>
+                <a href="#sources">Sources</a>
                 <a href="#contact">Contact</a>
             </div>
+
         </nav>
+
     </header>
+
 
     <main>
 
-        <!-- HOME -->
-        <section id="home" class="hero">
+        <!-- HOMEPAGE -->
+
+        <section id="home" class="hero wrap">
 
             <div class="hero-content">
 
-                <p class="tag">● SCST1133 / E-PORTFOLIO</p>
+                <p class="eyebrow">
+                    <span class="dot"></span>
+                    SCST1133 / DATA ENGINEERING ECOSYSTEM
+                </p>
 
                 <p class="intro">Hello, I'm</p>
 
-                <h1>AMNI <span>NAJIHA.</span></h1>
+                <h1>AMNI<br><span>NAJIHA.</span></h1>
 
-                <h2>Computer Science (Data Engineering)</h2>
+                <h2>
+                    Computer Science
+                    <span>/</span>
+                    Data Engineering
+                </h2>
 
-                <p class="description">
-                    Exploring code, data and the future of
-                    technology through creativity, curiosity
-                    and continuous learning.
+                <p class="lead">
+                    Exploring the connection between code,
+                    data and technology through curiosity,
+                    continuous learning and practical experiences.
                 </p>
 
                 <div class="buttons">
 
-                    <a href="#about" class="btn">
-                        Explore Portfolio ↗
+                    <a class="button primary" href="#about">
+                        Explore My Portfolio ↗
                     </a>
 
-                    <a href="https://github.com/amninajiha"
+                    <a class="button"
+                       href="https://github.com/amninajiha"
                        target="_blank"
-                       rel="noopener noreferrer"
-                       class="btn-outline">
+                       rel="noopener noreferrer">
                         GitHub ↗
                     </a>
 
@@ -66,13 +83,17 @@
 
             </div>
 
-            <div class="hero-visual">
+            <div class="hero-visual" aria-hidden="true">
 
                 <div class="orbit orbit-one"></div>
                 <div class="orbit orbit-two"></div>
                 <div class="orbit orbit-three"></div>
 
-                <div class="core">AN.</div>
+                <div class="core">AN<span>.</span></div>
+
+                <div class="visual-caption">
+                    CODE / DATA / DISCOVERY
+                </div>
 
             </div>
 
@@ -80,13 +101,14 @@
 
 
         <!-- 01 PROFESSIONAL PROFILE -->
-        <section id="about" class="section">
 
-            <p class="tag">01 / PROFESSIONAL PROFILE</p>
+        <section id="about" class="section wrap">
+
+            <p class="eyebrow">01 / PROFESSIONAL PROFILE</p>
 
             <h2>About Me<span>.</span></h2>
 
-            <p>
+            <p class="lead">
                 I am a Computer Science student specialising
                 in Data Engineering at Universiti Teknologi
                 Malaysia (UTM).
@@ -95,62 +117,105 @@
             <p>
                 I am interested in programming, technology
                 and understanding how data can be collected,
-                processed and transformed into meaningful
+                organised and transformed into meaningful
                 information.
             </p>
 
             <p>
-                This e-portfolio presents my academic journey,
+                This e-portfolio showcases my academic journey,
                 technical skills, selected work and learning
                 experiences throughout SCST1133,
                 Data Engineering Ecosystem.
             </p>
 
-            <div class="university">
 
-                <!-- Upload the official Faculty logo as utm-fc.png,
-                     then remove the comment marks around the img. -->
+            <!-- OFFICIAL UTM FACULTY LOGO -->
 
-                <!--
-                <img src="utm-fc.png"
-                     alt="UTM Faculty of Computing official logo">
-                -->
+            <div class="card university">
+
+                <img
+                    class="faculty-logo"
+                    src="https://brand.utm.my/wp-content/uploads/sites/21/formidable/6/Faculty-of-Computing.jpg"
+                    alt="Official UTM Faculty of Computing Logo"
+                    onerror="this.onerror=null;this.src='utm-fc.jpg';"
+                >
 
                 <div>
-                    <h3>Universiti Teknologi Malaysia</h3>
-                    <p>Faculty of Computing</p>
-                    <p>Computer Science (Data Engineering)</p>
+
+                    <p class="eyebrow">
+                        UNIVERSITI TEKNOLOGI MALAYSIA
+                    </p>
+
+                    <h3>Faculty of Computing</h3>
+
+                    <p>
+                        Computer Science (Data Engineering)
+                    </p>
+
                 </div>
 
             </div>
+
+
+            <!-- TECHNICAL SKILLS -->
 
             <h3 class="subheading">Technical Skills</h3>
 
             <div class="skills-grid">
 
-                <div class="card skill">
+                <article class="card skill">
+
                     <div class="skill-icon">C++</div>
+
                     <h3>C++</h3>
-                    <p>Programming and problem-solving</p>
-                </div>
 
-                <div class="card skill">
+                    <p>
+                        Programming fundamentals and
+                        logical problem-solving.
+                    </p>
+
+                </article>
+
+
+                <article class="card skill">
+
                     <div class="skill-icon">GIT</div>
+
                     <h3>Git</h3>
-                    <p>Version control</p>
-                </div>
 
-                <div class="card skill">
+                    <p>
+                        Version control and tracking
+                        source code changes.
+                    </p>
+
+                </article>
+
+
+                <article class="card skill">
+
                     <div class="skill-icon">&lt;/&gt;</div>
-                    <h3>GitHub</h3>
-                    <p>Code repository management</p>
-                </div>
 
-                <div class="card skill">
+                    <h3>GitHub</h3>
+
+                    <p>
+                        Code repositories, project management
+                        and collaboration.
+                    </p>
+
+                </article>
+
+
+                <article class="card skill">
+
                     <div class="skill-icon">VS</div>
+
                     <h3>VS Code</h3>
-                    <p>Code editing and development</p>
-                </div>
+
+                    <p>
+                        Code editing and software development.
+                    </p>
+
+                </article>
 
             </div>
 
@@ -158,141 +223,206 @@
 
 
         <!-- 02 LEARNING JOURNEY -->
-        <section id="journey" class="section">
 
-            <p class="tag">02 / LEARNING DEVELOPMENT</p>
+        <section id="journey" class="section wrap">
 
-            <h2>Learning Journey<span>.</span></h2>
+            <p class="eyebrow">02 / LEARNING JOURNEY</p>
 
-            <p>
-                Exploring the key concepts and technologies
-                within the data engineering ecosystem.
+            <h2>From Foundations to Innovation<span>.</span></h2>
+
+            <p class="lead">
+                My learning journey follows the six themes
+                of SCST1133, from understanding computing
+                fundamentals to exploring responsible
+                data engineering solutions.
             </p>
 
             <div class="grid">
 
-                <div class="card">
-                    <span class="number">01</span>
+                <article class="card">
+
+                    <p class="number">01</p>
+
                     <h3>Foundations</h3>
-                    <p>
-                        Understanding computing fundamentals
-                        and essential digital tools.
-                    </p>
-                </div>
 
-                <div class="card">
-                    <span class="number">02</span>
+                    <p>
+                        Understanding computing concepts,
+                        information technology and essential
+                        digital tools that support
+                        data-driven systems.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <p class="number">02</p>
+
                     <h3>Data Landscape</h3>
-                    <p>
-                        Exploring data engineering concepts
-                        and the importance of data in
-                        modern organisations.
-                    </p>
-                </div>
 
-                <div class="card">
-                    <span class="number">03</span>
+                    <p>
+                        Exploring the importance of data
+                        and the role of data engineering
+                        in modern organisations.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <p class="number">03</p>
+
                     <h3>Data Ecosystem</h3>
-                    <p>
-                        Understanding industry roles,
-                        technologies and collaboration.
-                    </p>
-                </div>
 
-                <div class="card">
-                    <span class="number">04</span>
+                    <p>
+                        Understanding professional roles,
+                        technologies and collaboration
+                        within the data engineering ecosystem.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <p class="number">04</p>
+
                     <h3>Data Lifecycle</h3>
-                    <p>
-                        Exploring data acquisition,
-                        processing, storage and engineering
-                        workflows.
-                    </p>
-                </div>
 
-                <div class="card">
-                    <span class="number">05</span>
+                    <p>
+                        Exploring data acquisition, storage,
+                        processing, transformation and
+                        engineering workflows.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <p class="number">05</p>
+
                     <h3>Responsibility</h3>
-                    <p>
-                        Understanding data governance,
-                        management and ethical practices.
-                    </p>
-                </div>
 
-                <div class="card">
-                    <span class="number">06</span>
+                    <p>
+                        Recognising the importance of data
+                        quality, governance, privacy
+                        and ethical practices.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <p class="number">06</p>
+
                     <h3>Innovation</h3>
+
                     <p>
                         Discovering emerging technologies,
                         design thinking and creative
-                        problem-solving.
+                        approaches to solving problems.
                     </p>
-                </div>
+
+                </article>
 
             </div>
 
         </section>
 
 
-        <!-- 03 SELECTED WORK AND EVENTS -->
-        <section id="events" class="section">
+        <!-- 03 EVENTS AND EVIDENCE -->
 
-            <p class="tag">03 / SELECTED WORK & EVIDENCE</p>
+        <section id="events" class="section wrap">
 
-            <h2>Events & Experiences<span>.</span></h2>
-
-            <p>
-                Connecting classroom knowledge with
-                real-world industry experiences.
+            <p class="eyebrow">
+                03 / SELECTED WORK &amp; EVIDENCE
             </p>
+
+            <h2>Events &amp; Experiences<span>.</span></h2>
+
+            <p class="lead">
+                Connecting academic knowledge with
+                real-world industry practices and
+                professional learning experiences.
+            </p>
+
 
             <div class="event-grid">
 
-                <!-- EVENT 1 -->
+
+                <!-- EVENT 1: CREATIVE THINKING -->
+
                 <article class="card event-card">
 
-                    <div class="event-banner">
-                        <span>01 / INDUSTRY TALK</span>
-                        <h3>Creative<br>Thinking</h3>
-                    </div>
+                    <a class="poster"
+                       href="creative-thinking.jpg"
+                       target="_blank"
+                       rel="noopener noreferrer">
 
-                    <!-- Add your event poster here later -->
+                        <img
+                            src="creative-thinking.jpg"
+                            alt="Creative Thinking Industry Talk Poster"
+                            loading="lazy"
+                        >
+
+                    </a>
 
                     <div class="event-body">
 
-                        <p class="tag">03 NOVEMBER 2026</p>
+                        <p class="eyebrow">
+                            INDUSTRY TALK / 01
+                        </p>
 
                         <h3>Creative Thinking</h3>
 
                         <p>
-                            This session explored how
-                            metacognition, creative thinking
-                            and organised problem-solving
-                            techniques can support effective
-                            decision-making.
+                            This session examined how awareness
+                            of our thinking habits, creative
+                            reasoning and structured approaches
+                            such as Polya's problem-solving
+                            framework can improve the way
+                            we solve computing problems.
                         </p>
 
-                        <div class="event-details">
+                        <dl class="details">
 
-                            <p>
-                                <strong>Speaker:</strong>
-                                Dr. Zahari Othman
-                            </p>
+                            <div>
+                                <dt>Date</dt>
+                                <dd>3 November 2026</dd>
+                            </div>
 
-                            <p>
-                                <strong>Time:</strong>
-                                10:00 AM – 6:00 PM
-                            </p>
+                            <div>
+                                <dt>Time</dt>
+                                <dd>10:00 AM – 6:00 PM</dd>
+                            </div>
 
-                            <p>
-                                <strong>Venue:</strong>
-                                N28, Faculty of Computing,
-                                UTM Skudai
-                            </p>
+                            <div>
+                                <dt>Venue</dt>
+                                <dd>BK1, Block N28, UTM Skudai</dd>
+                            </div>
 
-                        </div>
+                            <div>
+                                <dt>Speaker</dt>
+                                <dd>Dr. Zahari Othman</dd>
+                            </div>
 
-                        <a href="#creative-reflection"
-                           class="text-link">
+                            <div>
+                                <dt>Position</dt>
+                                <dd>
+                                    Director, Centre for Teaching
+                                    Thinking &amp; Innovation
+                                    (CenT-TI)
+                                </dd>
+                            </div>
+
+                        </dl>
+
+                        <a class="text-link"
+                           href="#creative-reflection">
                             Read Reflection ↗
                         </a>
 
@@ -301,51 +431,75 @@
                 </article>
 
 
-                <!-- EVENT 2 -->
+                <!-- EVENT 2: ORTECH -->
+
                 <article class="card event-card">
 
-                    <div class="event-banner purple">
-                        <span>02 / INDUSTRY TALK</span>
-                        <h3>Case Study:<br>ORTECH</h3>
-                    </div>
+                    <a class="poster"
+                       href="ortech-talk.jpg"
+                       target="_blank"
+                       rel="noopener noreferrer">
 
-                    <!-- Add your event poster here later -->
+                        <img
+                            src="ortech-talk.jpg"
+                            alt="ORTECH Industry Talk Poster"
+                            loading="lazy"
+                        >
+
+                    </a>
 
                     <div class="event-body">
 
-                        <p class="tag">24 NOVEMBER 2026</p>
+                        <p class="eyebrow">
+                            INDUSTRY TALK / 02
+                        </p>
 
                         <h3>Case Study: ORTECH</h3>
 
                         <p>
-                            This industry talk introduced
-                            practical analytics engineering
-                            methods used to convert raw
-                            platform data into dependable
-                            information for business reporting.
+                            The session introduced how analytics
+                            engineering transforms raw platform
+                            data into reliable business information.
+                            It emphasised organised data
+                            transformation, version control
+                            and automated testing before
+                            information is presented in reports.
                         </p>
 
-                        <div class="event-details">
+                        <dl class="details">
 
-                            <p>
-                                <strong>Speaker:</strong>
-                                Muhammad Haziq
-                            </p>
+                            <div>
+                                <dt>Date</dt>
+                                <dd>24 November 2026</dd>
+                            </div>
 
-                            <p>
-                                <strong>Time:</strong>
-                                10:15 AM
-                            </p>
+                            <div>
+                                <dt>Time</dt>
+                                <dd>10:15 AM</dd>
+                            </div>
 
-                            <p>
-                                <strong>Venue:</strong>
-                                DK7, Block N24, UTM Skudai
-                            </p>
+                            <div>
+                                <dt>Venue</dt>
+                                <dd>DK7, Block N24, UTM Skudai</dd>
+                            </div>
 
-                        </div>
+                            <div>
+                                <dt>Speaker</dt>
+                                <dd>Muhammad Haziq</dd>
+                            </div>
 
-                        <a href="#ortech-reflection"
-                           class="text-link">
+                            <div>
+                                <dt>Position</dt>
+                                <dd>
+                                    Manager, Analytics Engineering,
+                                    ORTECH
+                                </dd>
+                            </div>
+
+                        </dl>
+
+                        <a class="text-link"
+                           href="#ortech-reflection">
                             Read Reflection ↗
                         </a>
 
@@ -355,60 +509,78 @@
 
             </div>
 
+            <!-- Add your coursework, reports, prototype,
+                 videos and additional project evidence here. -->
+
         </section>
 
 
-        <!-- 04 REFLECTION -->
-        <section id="reflection" class="section">
+        <!-- 04 REFLECTIONS -->
 
-            <p class="tag">04 / PERSONAL DEVELOPMENT</p>
+        <section id="reflection" class="section wrap">
 
-            <h2>Reflections<span>.</span></h2>
+            <p class="eyebrow">
+                04 / REFLECTION ON ARTIFACTS
+            </p>
 
-            <article id="creative-reflection" class="card reflection">
+            <h2>What I Learned<span>.</span></h2>
 
-                <p class="tag">REFLECTION 01</p>
+
+            <!-- CREATIVE THINKING REFLECTION -->
+
+            <article id="creative-reflection"
+                     class="card reflection">
+
+                <p class="eyebrow">REFLECTION / 01</p>
 
                 <h3>Creative Thinking</h3>
 
                 <p>
-                    The industry talk introduced me to the
-                    importance of understanding my own thinking
-                    process when approaching complex problems.
-                    Its purpose was to encourage more organised
-                    and creative approaches to problem-solving.
+                    The industry talk by Dr. Zahari Othman
+                    introduced me to the importance of
+                    understanding my own thinking process
+                    when approaching complex problems.
+                    The session highlighted how creativity
+                    and structured reasoning can contribute
+                    to effective decision-making.
                 </p>
 
                 <p>
-                    I learned that breaking a problem into
-                    smaller components, identifying patterns
-                    and evaluating possible solutions can
-                    improve decision-making in computing
-                    and data engineering.
+                    I gained a better understanding of how
+                    breaking a problem into smaller components,
+                    recognising patterns and reviewing possible
+                    solutions can improve problem-solving.
+                    These techniques are particularly relevant
+                    to programming and data engineering.
                 </p>
 
                 <p>
-                    A challenge to consider is connecting
-                    abstract thinking techniques with practical
-                    computing situations. Comparing different
-                    solutions before selecting an approach
-                    could help address this challenge.
+                    One challenge to consider is connecting
+                    theoretical thinking strategies with
+                    practical computing tasks. For example,
+                    when debugging a program, examining
+                    different possible causes before making
+                    changes can provide a more systematic
+                    approach to finding solutions.
                 </p>
 
                 <p>
                     This experience relates to CLO1 because
                     it connects computing concepts with
-                    systematic thinking and problem-solving.
+                    systems thinking, analytical reasoning
+                    and structured problem-solving.
                 </p>
 
                 <p>
-                    Moving forward, I aim to practise these
-                    techniques when completing programming
-                    tasks and analysing data-related problems.
+                    Moving forward, I aim to improve my
+                    ability to plan, evaluate and refine
+                    solutions when completing programming
+                    assignments and data-related tasks.
                 </p>
 
                 <div class="labels">
                     <span>CLO1</span>
+                    <span>Metacognition</span>
                     <span>Critical Thinking</span>
                     <span>Problem-Solving</span>
                 </div>
@@ -416,54 +588,63 @@
             </article>
 
 
-            <article id="ortech-reflection" class="card reflection">
+            <!-- ORTECH REFLECTION -->
 
-                <p class="tag">REFLECTION 02</p>
+            <article id="ortech-reflection"
+                     class="card reflection">
+
+                <p class="eyebrow">REFLECTION / 02</p>
 
                 <h3>Case Study: ORTECH</h3>
 
                 <p>
-                    This session provided insight into how
-                    analytics engineering connects raw data
-                    with meaningful business information.
-                    It highlighted the purpose of structured
-                    data transformation and reliable reporting.
+                    The industry talk by Muhammad Haziq
+                    provided insight into how analytics
+                    engineering connects raw data with
+                    meaningful business information.
+                    It demonstrated why collecting data
+                    is only the beginning of an effective
+                    data engineering workflow.
                 </p>
 
                 <p>
-                    I gained a better understanding of how
-                    version control, automated testing and
-                    organised transformation workflows can
-                    improve data consistency and quality.
+                    I developed a better understanding of
+                    how data transformation, version control
+                    and automated testing help maintain
+                    reliable and consistent information.
+                    These practices can reduce errors
+                    and improve the quality of reporting.
                 </p>
 
                 <p>
-                    One challenge in data engineering is
-                    ensuring that information remains reliable
-                    when it comes from different sources.
-                    Standardised data models and validation
-                    processes can help reduce inconsistencies.
+                    A significant challenge in data
+                    engineering is maintaining consistency
+                    when information originates from
+                    different sources. Establishing common
+                    data rules and validating outputs
+                    can help prevent inaccurate results.
                 </p>
 
                 <p>
-                    This talk connects with CLO2 by explaining
-                    industry practices used within the data
-                    engineering lifecycle. It provides
-                    conceptual preparation for constructing
-                    a basic data workflow.
+                    The session connects to CLO2 by
+                    introducing industry practices involved
+                    in the data engineering lifecycle.
+                    It provides conceptual preparation
+                    for constructing a basic data workflow.
                 </p>
 
                 <p>
                     In the future, I would like to explore
-                    practical data transformation tools and
-                    develop my understanding of automated
-                    data quality checks.
+                    practical data transformation tools
+                    and develop my understanding of
+                    automated data quality validation.
                 </p>
 
                 <div class="labels">
-                    <span>CLO2</span>
+                    <span>CLO2 / Conceptual Link</span>
                     <span>Analytics Engineering</span>
                     <span>Data Quality</span>
+                    <span>Version Control</span>
                 </div>
 
             </article>
@@ -472,92 +653,156 @@
 
 
         <!-- 05 COURSE LEARNING SUMMARY -->
-        <section id="summary" class="section">
 
-            <p class="tag">05 / COURSE OUTCOMES</p>
+        <section id="summary" class="section wrap">
 
-            <h2>Course Learning Summary<span>.</span></h2>
+            <p class="eyebrow">
+                05 / COURSE LEARNING SUMMARY
+            </p>
 
-            <p>
-                SCST1133 introduces the foundations of
-                data engineering, its lifecycle, industry
-                practices and professional responsibilities.
+            <h2>Knowledge into Practice<span>.</span></h2>
+
+            <p class="lead">
+                Throughout SCST1133, I have explored
+                computing fundamentals, data engineering
+                workflows, industry practices and the
+                importance of responsible data management.
             </p>
 
             <div class="grid">
 
-                <div class="card">
-                    <span class="number">CLO1</span>
-                    <h3>Explain</h3>
-                    <p>
-                        Explain computing concepts and their
-                        role in data-driven systems using
-                        systems thinking.
-                    </p>
-                </div>
+                <article class="card">
 
-                <div class="card">
-                    <span class="number">CLO2</span>
+                    <p class="number">CLO1</p>
+
+                    <h3>Explain</h3>
+
+                    <p>
+                        Explain basic information technology
+                        concepts and their role in data-driven
+                        systems using systems thinking.
+                    </p>
+
+                    <p>
+                        Related learning: Creative Thinking
+                        industry talk and structured
+                        problem-solving.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <p class="number">CLO2</p>
+
                     <h3>Construct</h3>
+
                     <p>
                         Construct a basic data engineering
-                        lifecycle using suitable technologies,
-                        practices and industry standards.
+                        lifecycle using appropriate
+                        technologies, practices and
+                        industry standards.
                     </p>
-                </div>
 
-                <div class="card">
-                    <span class="number">CLO3</span>
-                    <h3>Develop</h3>
                     <p>
-                        Develop a prototype that demonstrates
-                        data engineering concepts, ethical
-                        principles and professional
+                        Related learning: ORTECH case study
+                        and data transformation concepts.
+                    </p>
+
+                    <!-- Add actual lifecycle project evidence. -->
+
+                </article>
+
+
+                <article class="card">
+
+                    <p class="number">CLO3</p>
+
+                    <h3>Develop</h3>
+
+                    <p>
+                        Develop a prototype addressing
+                        the data engineering ecosystem
+                        and lifecycle while demonstrating
+                        ethical principles and professional
                         responsibility.
                     </p>
-                </div>
+
+                    <p>
+                        This is an area for further
+                        practical development.
+                    </p>
+
+                    <!-- Add actual prototype evidence. -->
+
+                </article>
 
             </div>
 
             <p class="summary-text">
                 My next goal is to strengthen my programming
-                abilities, gain practical experience with data
-                workflows and develop projects that demonstrate
-                these course learning outcomes.
+                abilities, gain practical experience with
+                data workflows and develop projects that
+                demonstrate my understanding of the
+                data engineering ecosystem.
             </p>
 
         </section>
 
 
-        <!-- 06 SOURCES -->
-        <section id="sources" class="section">
+        <!-- 06 SOURCES AND ACKNOWLEDGEMENTS -->
 
-            <p class="tag">06 / REFERENCES & CREDITS</p>
+        <section id="sources" class="section wrap">
 
-            <h2>Sources & Acknowledgements<span>.</span></h2>
+            <p class="eyebrow">
+                06 / SOURCES &amp; ACKNOWLEDGEMENTS
+            </p>
+
+            <h2>Credits &amp; References<span>.</span></h2>
 
             <div class="card">
-
-                <h3>Academic References</h3>
 
                 <ul class="references">
 
                     <li>
-                        <a href="https://drshahizan.github.io/scst1133/"
+                        <a href="https://drshahizan.github.io/scst1133/assessments/eportfolio.html"
                            target="_blank"
                            rel="noopener noreferrer">
-                            SCST1133 Data Engineering Ecosystem
+                            SCST1133 E-Portfolio Assignment Guide
                         </a>
+                        — Course requirements and learning outcomes.
                     </li>
 
                     <li>
                         Creative Thinking Industry Talk,
-                        Dr. Zahari Othman, 3 November 2026.
+                        Dr. Zahari Othman,
+                        3 November 2026.
                     </li>
 
                     <li>
-                        ORTECH Industry Talk,
-                        Muhammad Haziq, 24 November 2026.
+                        Case Study: ORTECH Industry Talk,
+                        Muhammad Haziq,
+                        24 November 2026.
+                    </li>
+
+                    <li>
+                        <a href="https://changhengwei.github.io/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Chang Heng Wei's Portfolio
+                        </a>
+                        — Reference for event information
+                        and topics.
+                    </li>
+
+                    <li>
+                        <a href="https://brand.utm.my/logo-directory/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            UTM Official Brand Directory
+                        </a>
+                        — Faculty of Computing logo.
                     </li>
 
                     <li>
@@ -566,19 +811,22 @@
                            rel="noopener noreferrer">
                             GitHub Pages Documentation
                         </a>
+                        — Website development and hosting.
                     </li>
 
                     <li>
-                        ChatGPT — assistance with website
-                        development and content drafting.
+                        ChatGPT — Assistance with website
+                        development, HTML, CSS and initial
+                        content drafting.
                     </li>
 
                 </ul>
 
                 <p>
-                    Appreciation to the lecturers, industry
-                    speakers and learning community of
-                    the Faculty of Computing, UTM.
+                    Special appreciation to the lecturers,
+                    industry speakers and learning community
+                    of the Faculty of Computing,
+                    Universiti Teknologi Malaysia.
                 </p>
 
             </div>
@@ -586,34 +834,40 @@
         </section>
 
 
-        <!-- CONTACT -->
-        <section id="contact" class="section contact">
+        <!-- CONTACT INFORMATION -->
 
-            <p class="tag">07 / GET IN TOUCH</p>
+        <section id="contact"
+                 class="section wrap contact">
+
+            <p class="eyebrow">GET IN TOUCH</p>
 
             <h2>Let's Connect<span>.</span></h2>
 
             <p>
-                Interested in technology, learning
-                and future opportunities?
-                Connect with me through my professional
-                platforms.
+                Interested in technology, learning and
+                future opportunities?
+                Feel free to connect with me through
+                my professional platforms.
             </p>
 
             <div class="buttons">
 
-                <a href="https://www.linkedin.com/in/nur-amni-najiha-4ab7a6344/"
+                <a class="button primary"
+                   href="https://www.linkedin.com/in/nur-amni-najiha-4ab7a6344/"
                    target="_blank"
-                   rel="noopener noreferrer"
-                   class="btn">
+                   rel="noopener noreferrer">
+
                     LinkedIn ↗
+
                 </a>
 
-                <a href="https://github.com/amninajiha"
+                <a class="button"
+                   href="https://github.com/amninajiha"
                    target="_blank"
-                   rel="noopener noreferrer"
-                   class="btn-outline">
+                   rel="noopener noreferrer">
+
                     GitHub ↗
+
                 </a>
 
             </div>
@@ -624,6 +878,7 @@
 
 
     <!-- FOOTER -->
+
     <footer>
 
         <p>DESIGNED FOR THE FUTURE.</p>
@@ -638,4 +893,5 @@
     </footer>
 
 </body>
+
 </html>
